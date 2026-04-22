@@ -16,6 +16,7 @@
     "start:catalog": "node services/catalog-service/src/server.js",
     "start:admin": "node services/admin-service/src/server.js",
     "start:all": "concurrently -n gateway,auth,patient,appointment,schedule,admission,clinical,payment,notification,catalog,admin \"npm run start:gateway\" \"npm run start:auth\" \"npm run start:patient\" \"npm run start:appointment\" \"npm run start:schedule\" \"npm run start:admission\" \"npm run start:clinical\" \"npm run start:payment\" \"npm run start:notification\" \"npm run start:catalog\" \"npm run start:admin\"",
+    "migrate:services": "node scripts/apply-service-migrations.js",
     "test": "echo \"No tests yet\""
   },
   "keywords": [],
