@@ -1,0 +1,31 @@
+{
+  "name": "ortho-hms",
+  "version": "1.0.0",
+  "description": "Orthopedic HMS microservices scaffold",
+  "main": "index.js",
+  "scripts": {
+    "start:gateway": "node gateway/src/server.js",
+    "start:auth": "node services/auth-service/src/server.js",
+    "start:patient": "node services/patient-service/src/server.js",
+    "start:appointment": "node services/appointment-service/src/server.js",
+    "start:schedule": "node services/schedule-service/src/server.js",
+    "start:admission": "node services/admission-service/src/server.js",
+    "start:clinical": "node services/clinical-service/src/server.js",
+    "start:payment": "node services/payment-service/src/server.js",
+    "start:notification": "node services/notification-service/src/server.js",
+    "start:catalog": "node services/catalog-service/src/server.js",
+    "start:admin": "node services/admin-service/src/server.js",
+    "start:all": "concurrently -n gateway,auth,patient,appointment,schedule,admission,clinical,payment,notification,catalog,admin \"npm run start:gateway\" \"npm run start:auth\" \"npm run start:patient\" \"npm run start:appointment\" \"npm run start:schedule\" \"npm run start:admission\" \"npm run start:clinical\" \"npm run start:payment\" \"npm run start:notification\" \"npm run start:catalog\" \"npm run start:admin\"",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  }
+}
